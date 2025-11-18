@@ -149,11 +149,11 @@ class _ExploreScreenState extends State<ExploreScreen> {
                         children: [
                           SizedBox(height: 10.0),
                           Image.asset(exps.image, height: 70.0, width: 140.0),
-                          SizedBox(height: 17.0),
+                          SizedBox(height: 10.0),
                           Text(
                             exps.tite,
                             style: TextStyle(
-                              fontSize: 14.0,
+                              fontSize: 10.0,
                               fontWeight: FontWeight.bold,
                               color: Colors.black,
                             ),

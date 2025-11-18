@@ -20,6 +20,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
   TextEditingController passwordClt = TextEditingController();
 
   bool isObscure = true;
+  bool isobscure= true;
 
   @override
   Widget build(BuildContext context) {
@@ -53,16 +54,6 @@ class _RegisterScreenState extends State<RegisterScreen> {
                 controller: nameClt,
                 decoration: InputDecoration(
                   labelText: "Full Name",
-                  hintText: "Enter your name",
-                  border: OutlineInputBorder(),
-                  suffixIcon: Icon(Icons.text_snippet_outlined),
-                ),
-              ),
-              SizedBox(height: 20.0),
-              TextFormField(
-                controller: usernameClt,
-                decoration: InputDecoration(
-                  labelText: "Summer Name",
                   hintText: "Enter your name",
                   border: OutlineInputBorder(),
                   suffixIcon: Icon(Icons.text_snippet_outlined),
@@ -104,6 +95,27 @@ class _RegisterScreenState extends State<RegisterScreen> {
                     },
                     icon: Icon(
                       isObscure
+                          ? Icons.visibility_off_outlined
+                          : Icons.visibility_outlined,
+                    ),
+                  ),
+                ),
+              ),
+              SizedBox(height: 20.0),
+              TextFormField(
+                controller: usernameClt,
+                decoration: InputDecoration(
+                  labelText: "Re-password",
+                  hintText: "Enter re-password ",
+                  border: OutlineInputBorder(),
+                  suffixIcon: IconButton(
+                    onPressed: () {
+                      setState(() {
+                        isobscure = !isobscure;
+                      });
+                    },
+                    icon: Icon(
+                      isobscure
                           ? Icons.visibility_off_outlined
                           : Icons.visibility_outlined,
                     ),
@@ -169,60 +181,6 @@ class _RegisterScreenState extends State<RegisterScreen> {
                       password: passwordClt.text,
                     );
                   },
-
-                  // onPressed: () async {
-                  //   try {
-                  //     //registerapiservice thake postData call korsi
-                  //     var response = await RegisterApicallService().postData(
-                  //       name: nameClt.text,
-                  //       username: usernameClt.text,
-                  //       lastname: lastnameClt.text,
-                  //       email: emailClt.text,
-                  //       password: passwordClt.text,
-                  //     );
-                  //
-                  //     // nul check korsi akhane response
-                  //     if (response != null) {
-                  //       print(response.statusCode);
-                  //       print(response.body);
-                  //
-                  //       var data = jsonDecode(response.body);
-                  //
-                  //       if (response.statusCode == 200 ||
-                  //           response.statusCode == 201) {
-                  //
-                  //         var token = data["data"]["token"];
-                  //         SharedPreferences per =
-                  //         await SharedPreferences.getInstance();
-                  //         await per.setString("token", token);
-                  //         print(token);
-                  //
-                  //         Navigator.push(
-                  //           context,
-                  //           MaterialPageRoute(
-                  //             builder: (context) => LoginScreen(),
-                  //           ),
-                  //         );
-                  //       }
-                  //       //api and user type data statuscode thik na thake tokhon ata dekhaibo
-                  //       // r jodi thik thake taile login screen jabe
-                  //       else {
-                  //         ScaffoldMessenger.of(
-                  //           context,
-                  //         ).showSnackBar(SnackBar(content: Text("Failed")));
-                  //       }
-                  //     }
-                  //     //api thik vabe cal na hole ai sms ui te dibe
-                  //     else {
-                  //       ScaffoldMessenger.of(
-                  //         context,
-                  //       ).showSnackBar(SnackBar(content: Text("Api Failed")));
-                  //     }
-                  //   } catch (e) {
-                  //     print("Wrong:$e");
-                  //   }
-                  //
-                  // },
                   child: Text(
                     "Sing Up",
                     style: TextStyle(

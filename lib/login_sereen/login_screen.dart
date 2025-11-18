@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:one_month_project/login_sereen/google_singin_firebase_service.dart';
 import 'package:one_month_project/login_sereen/login_apicall_service.dart';
 import 'package:one_month_project/register_screen/register_screen.dart';
@@ -23,25 +24,25 @@ class _LoginScreenState extends State<LoginScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              SizedBox(height: 220.0),
+              SizedBox(height: 220.h),
               Text(
                 "Login First",
                 style: TextStyle(
-                  fontSize: 24.0,
+                  fontSize: 24.sp,
                   fontWeight: FontWeight.bold,
                   color: Colors.black,
                 ),
               ),
-              SizedBox(height: 20.0),
+              SizedBox(height: 20.h),
               Text(
                 "Enter your email and password",
                 style: TextStyle(
-                  fontSize: 18.0,
+                  fontSize: 18.sp,
                   fontWeight: FontWeight.bold,
                   color: Colors.black,
                 ),
               ),
-              SizedBox(height: 60.0),
+              SizedBox(height: 60.h),
               TextFormField(
                 controller: emailClt,
                 decoration: InputDecoration(
@@ -51,7 +52,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   suffixIcon: Icon(Icons.email_outlined),
                 ),
               ),
-              SizedBox(height: 30.0),
+              SizedBox(height: 30.h),
               TextFormField(
                 obscureText: _isobscure,
                 controller: passwordClt,
@@ -73,9 +74,9 @@ class _LoginScreenState extends State<LoginScreen> {
                   ),
                 ),
               ),
-              SizedBox(height: 20.0),
+              SizedBox(height: 20.h),
               Padding(
-                padding: const EdgeInsets.only(left: 220),
+                padding: const EdgeInsets.only(left: 200),
                 child: InkWell(
                   onTap: () {},
                   child: Text(
@@ -87,7 +88,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   ),
                 ),
               ),
-              SizedBox(height: 50.0),
+              SizedBox(height: 50.h),
               Center(
                 child: ElevatedButton(
                   onPressed: () async {
@@ -104,45 +105,62 @@ class _LoginScreenState extends State<LoginScreen> {
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Colors.green,
                     padding: EdgeInsets.symmetric(horizontal: 150.0),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(10),
+                    ),
                   ),
                 ),
               ),
-              SizedBox(height: 10.0),
+              SizedBox(height: 10.h),
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Expanded(child: Divider(height: 20, color: Colors.brown)),
+                  Expanded(
+                    child: Divider(height: 20.h, color: Colors.brown),
+                  ),
                   Text("OR", style: TextStyle(fontSize: 14.0)),
-                  Expanded(child: Divider(height: 20, color: Colors.brown)),
+                  Expanded(
+                    child: Divider(height: 20.h, color: Colors.brown),
+                  ),
                 ],
               ),
-              SizedBox(height: 10.0),
+              SizedBox(height: 10.h),
               Center(
                 child: ElevatedButton(
                   onPressed: () {
                     GoogleAuthSinginService().signInWithGoogle();
                   },
-                  child: Row(
-                    children: [
-                      Image.asset(
-                        "assets/images/png/google.png",
-                        height: 40.0,
-                        width: 40.0,
-                      ),
-                      SizedBox(width: 10.0),
-                      Text(
-                        "Continue with Google",
-                        style: TextStyle(fontWeight: FontWeight.bold),
-                      ),
-                    ],
+                  child: Text(
+                    "Continue with Google",
+                    style: TextStyle(
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
                   ),
+                  // Row(
+                  //   children: [
+                  //     Image.asset(
+                  //       "assets/images/png/google.png",
+                  //       height: 40.0,
+                  //       width: 40.0,
+                  //     ),
+                  //      SizedBox(width: 10.0),
+                  //     Text(
+                  //       "Continue with Google",
+                  //       style: TextStyle(fontWeight: FontWeight.bold,color: Colors.white),
+                  //     ),
+                  //   ],
+                  // ),
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Colors.blueAccent,
                     padding: EdgeInsets.symmetric(horizontal: 90.0),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(10),
+                    ),
                   ),
                 ),
               ),
-              SizedBox(height: 30.0),
+              SizedBox(height: 30.h),
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
@@ -153,7 +171,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       color: Colors.black,
                     ),
                   ),
-                  SizedBox(width: 10.0),
+                  SizedBox(width: 10.w),
                   InkWell(
                     onTap: () {
                       Navigator.push(

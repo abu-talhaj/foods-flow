@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
+import 'package:one_month_project/login_sereen/google_singin_firebase_service.dart';
+import 'package:one_month_project/login_sereen/login_screen.dart';
 
 class AccountScreen extends StatefulWidget {
   const AccountScreen({super.key});
@@ -8,6 +11,9 @@ class AccountScreen extends StatefulWidget {
 }
 
 class _AccountScreenState extends State<AccountScreen> {
+
+  final GoogleAuthSinginService googleAuth =GoogleAuthSinginService();
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -134,7 +140,10 @@ class _AccountScreenState extends State<AccountScreen> {
               Container(
                 height: 50,
                 child: ElevatedButton(
-                  onPressed: () {},
+                  onPressed: () {
+                    googleAuth.signOutGoogle();
+                    Get.offAll(LoginScreen());
+                  },
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [

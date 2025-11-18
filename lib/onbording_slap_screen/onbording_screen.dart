@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:one_month_project/login_sereen/login_screen.dart';
 import 'package:one_month_project/register_screen/register_screen.dart';
 
 class OnbordingScreen extends StatefulWidget {
@@ -57,7 +58,7 @@ class _OnbordingScreenState extends State<OnbordingScreen> {
                       Navigator.push(
                         context,
                         MaterialPageRoute(
-                          builder: (context) => RegisterScreen(),
+                          builder: (context) => LoginScreen(),
                         ),
                       );
                     },

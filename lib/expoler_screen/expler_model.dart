@@ -158,7 +158,7 @@ List<ExplerModel> explore = [
   ExplerModel(image: "assets/images/png/e2.png", tite: "Rice"),
   ExplerModel(
     image: "assets/images/png/e3.png",
-    tite: "Fresh Fruits& Vegetable",
+    tite: "Fresh Vegetable",
   ),
   ExplerModel(image: "assets/images/png/e4.png", tite: "Cooking Oil & Ghee"),
   ExplerModel(image: "assets/images/png/e5.png", tite: "Meat & Fish"),
