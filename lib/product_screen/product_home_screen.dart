@@ -650,7 +650,6 @@ class _ProductHomeScreenState extends State<ProductHomeScreen> {
                         ),
                       ),
                     ),
-
                     Container(
                       height: 200.0,
                       width: 200.0,

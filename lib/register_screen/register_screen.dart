@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 import 'package:one_month_project/login_sereen/login_screen.dart';
 import 'package:one_month_project/register_screen/register_apicall_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -208,10 +209,11 @@ class _RegisterScreenState extends State<RegisterScreen> {
                   SizedBox(width: 10.0),
                   InkWell(
                     onTap: () {
-                      Navigator.push(
-                        context,
-                        MaterialPageRoute(builder: (context) => LoginScreen()),
-                      );
+                      Get.to(LoginScreen());
+                      // Navigator.push(
+                      //   context,
+                      //   MaterialPageRoute(builder: (context) => LoginScreen()),
+                      // );
                     },
                     child: Text(
                       "login now",

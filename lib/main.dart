@@ -20,11 +20,10 @@ class MyApp extends StatelessWidget {
       designSize: Size(390, 844),
       minTextAdapt: true,
       splitScreenMode: true,
-      builder: (context,child){
-        return GetMaterialApp(
-          home: child,
-        );
-      },child: const SlapScreen(),
+      builder: (context, child) {
+        return GetMaterialApp(home: child);
+      },
+      child: const SlapScreen(),
     );
   }
 }

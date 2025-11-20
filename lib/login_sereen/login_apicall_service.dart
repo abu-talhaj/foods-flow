@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:get/get.dart';
 import 'package:http/http.dart' as http;
 import 'dart:convert';
 import 'package:flutter/material.dart';
@@ -21,9 +22,6 @@ class LoginApicallService {
 
         // api er problem email dile asa na but username dilam tokhon login hoilo
         body: jsonEncode({"username": email, "password": password}),
-
-
-
       );
 
       print(response.statusCode);
@@ -60,10 +58,11 @@ class Loginservice {
               context,
             ).showSnackBar(SnackBar(content: Text("Login Successfully")));
 
-            Navigator.pushReplacement(
-              context,
-              MaterialPageRoute(builder: (_) => BottonNavBarScreen()),
-            );
+            Get.offAll(BottonNavBarScreen());
+            // Navigator.pushReplacement(
+            //   context,
+            //   MaterialPageRoute(builder: (_) => BottonNavBarScreen()),
+            // );
           } else {
             ScaffoldMessenger.of(
               context,

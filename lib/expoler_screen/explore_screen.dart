@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 import 'package:one_month_project/expoler_screen/expler_model.dart';
 import 'package:one_month_project/expoler_screen/exploer_details_screen.dart';
 
@@ -99,12 +100,13 @@ class _ExploreScreenState extends State<ExploreScreen> {
                   final exp = filteredExplore[index];
                   return InkWell(
                     onTap: () {
-                      Navigator.push(
-                        context,
-                        MaterialPageRoute(
-                          builder: (context) => ExploerDetailsScreen(),
-                        ),
-                      );
+                      Get.to(ExploerDetailsScreen());
+                      // Navigator.push(
+                      //   context,
+                      //   MaterialPageRoute(
+                      //     builder: (context) => ExploerDetailsScreen(),
+                      //   ),
+                      // );
                     },
                     child: Card(
                       color: CardColor[index % CardColor.length],

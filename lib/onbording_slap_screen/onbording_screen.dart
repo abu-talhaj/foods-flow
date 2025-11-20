@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 import 'package:one_month_project/login_sereen/login_screen.dart';
 import 'package:one_month_project/register_screen/register_screen.dart';
 
@@ -55,12 +56,13 @@ class _OnbordingScreenState extends State<OnbordingScreen> {
                   SizedBox(height: 50.0),
                   ElevatedButton(
                     onPressed: () {
-                      Navigator.push(
-                        context,
-                        MaterialPageRoute(
-                          builder: (context) => LoginScreen(),
-                        ),
-                      );
+                      Get.to(LoginScreen());
+                      // Navigator.push(
+                      //   context,
+                      //   MaterialPageRoute(
+                      //     builder: (context) => LoginScreen(),
+                      //   ),
+                      // );
                     },
                     child: Text(
                       "Get Started",

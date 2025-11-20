@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 import 'package:one_month_project/onbording_slap_screen/onbording_screen.dart';
 import 'dart:async';
 
@@ -15,10 +16,7 @@ class _SlapScreenState extends State<SlapScreen> {
     // TODO: implement initState
     super.initState();
     Timer(Duration(seconds: 2), () {
-      Navigator.pushReplacement(
-        context,
-        MaterialPageRoute(builder: (context) => OnbordingScreen()),
-      );
+      Get.off(OnbordingScreen());
     });
   }
 
@@ -33,10 +31,11 @@ class _SlapScreenState extends State<SlapScreen> {
             children: [
               InkWell(
                 onTap: () {
-                  Navigator.push(
-                    context,
-                    MaterialPageRoute(builder: (context) => OnbordingScreen()),
-                  );
+                  Get.to(OnbordingScreen());
+                  // Navigator.push(
+                  //   context,
+                  //   MaterialPageRoute(builder: (context) => OnbordingScreen()),
+                  // );
                 },
                 child: Container(
                   height: 200.0,
