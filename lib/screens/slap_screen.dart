@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:one_month_project/onbording_slap_screen/onbording_screen.dart';
 import 'dart:async';
+import 'package:one_month_project/screens/onbording_screen.dart';
 
 class SlapScreen extends StatefulWidget {
   const SlapScreen({super.key});

@@ -1,9 +1,8 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 import 'package:flutter/material.dart';
+import 'package:one_month_project/screens/login_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:one_month_project/register_screen/register_apicall_service.dart';
-import 'package:one_month_project/login_sereen/login_screen.dart';
 
 class RegisterApicallService {
   Future<http.Response?> postData({

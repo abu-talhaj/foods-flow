@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:one_month_project/expoler_screen/expler_model.dart';
+import 'package:one_month_project/models/expler_model.dart';
 
 class ExploerDetailsScreen extends StatefulWidget {
   const ExploerDetailsScreen({super.key});
@@ -65,10 +65,11 @@ class _ExploerDetailsScreenState extends State<ExploerDetailsScreen> {
                             child: Padding(
                               padding: const EdgeInsets.all(8.0),
                               child: Row(
-                                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                                mainAxisAlignment:
+                                    MainAxisAlignment.spaceBetween,
                                 children: [
                                   Text(
-                                   " \$ ${exps.price}",
+                                    " \$ ${exps.price}",
                                     style: TextStyle(
                                       fontWeight: FontWeight.bold,
                                       color: Colors.black,

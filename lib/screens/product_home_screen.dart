@@ -1,8 +1,7 @@
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
+import 'package:one_month_project/service/products_apicall_service.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
-
-import 'products_apicall _service.dart';
 
 class ProductHomeScreen extends StatefulWidget {
   const ProductHomeScreen({super.key});
@@ -13,6 +12,12 @@ class ProductHomeScreen extends StatefulWidget {
 
 class _ProductHomeScreenState extends State<ProductHomeScreen> {
   final TextEditingController searchClt = TextEditingController();
+  @override
+  void dispose() {
+    super.dispose();
+    searchClt.dispose();
+  }
+
   int AnimatedIndex = 0;
   int item = 0;
 

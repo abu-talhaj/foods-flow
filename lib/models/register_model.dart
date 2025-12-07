@@ -1,27 +1,28 @@
 // To parse this JSON data, do
 //
-//     final loginModel = loginModelFromJson(jsonString);
+//     final registerModel = registerModelFromJson(jsonString);
 
 import 'dart:convert';
 
-LoginModel loginModelFromJson(String str) => LoginModel.fromJson(json.decode(str));
+RegisterModel registerModelFromJson(String str) =>
+    RegisterModel.fromJson(json.decode(str));
 
-String loginModelToJson(LoginModel data) => json.encode(data.toJson());
+String registerModelToJson(RegisterModel data) => json.encode(data.toJson());
 
-class LoginModel {
+class RegisterModel {
   String status;
   String message;
   DateTime timestamp;
   Data data;
 
-  LoginModel({
+  RegisterModel({
     required this.status,
     required this.message,
     required this.timestamp,
     required this.data,
   });
 
-  factory LoginModel.fromJson(Map<String, dynamic> json) => LoginModel(
+  factory RegisterModel.fromJson(Map<String, dynamic> json) => RegisterModel(
     status: json["status"],
     message: json["message"],
     timestamp: DateTime.parse(json["timestamp"]),

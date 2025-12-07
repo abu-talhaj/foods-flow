@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:one_month_project/expoler_screen/expler_model.dart';
-import 'package:one_month_project/expoler_screen/exploer_details_screen.dart';
+import 'package:one_month_project/models/expler_model.dart';
+import 'package:one_month_project/screens/exploer_details_screen.dart';
 
 class ExploreScreen extends StatefulWidget {
   const ExploreScreen({super.key});
@@ -12,7 +12,6 @@ class ExploreScreen extends StatefulWidget {
 
 class _ExploreScreenState extends State<ExploreScreen> {
   TextEditingController searchClt = TextEditingController();
-
   List<ExplerModel> filteredExplore = List.from(explore);
   List<ExplerModels> filteredDetails = List.from(details);
 
@@ -27,11 +26,9 @@ class _ExploreScreenState extends State<ExploreScreen> {
 
     setState(() {
       if (query.isEmpty) {
-
         filteredExplore = List.from(explore);
         filteredDetails = List.from(details);
       } else {
-
         List<ExplerModel> matchingExplore = explore
             .where((item) => item.tite.toLowerCase().contains(query))
             .toList();

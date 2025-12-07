@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:one_month_project/login_sereen/google_singin_firebase_service.dart';
-import 'package:one_month_project/login_sereen/login_apicall_service.dart';
-import 'package:one_month_project/register_screen/register_screen.dart';
+import 'package:one_month_project/screens/register_screen.dart';
+import 'package:one_month_project/service/google_singin_firebase_service.dart';
+import 'package:one_month_project/service/login_apicall_service.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
@@ -14,6 +14,13 @@ class LoginScreen extends StatefulWidget {
 class _LoginScreenState extends State<LoginScreen> {
   TextEditingController emailClt = TextEditingController();
   TextEditingController passwordClt = TextEditingController();
+  @override
+  void dispose() {
+    super.dispose();
+    emailClt.dispose();
+    passwordClt.dispose();
+  }
+
   bool _isobscure = true;
   @override
   Widget build(BuildContext context) {

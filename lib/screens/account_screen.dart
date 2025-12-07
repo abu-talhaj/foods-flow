@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:one_month_project/login_sereen/google_singin_firebase_service.dart';
-import 'package:one_month_project/login_sereen/login_screen.dart';
+import 'package:one_month_project/screens/login_screen.dart';
+import 'package:one_month_project/service/google_singin_firebase_service.dart';
 
 class AccountScreen extends StatefulWidget {
   const AccountScreen({super.key});
@@ -11,8 +11,7 @@ class AccountScreen extends StatefulWidget {
 }
 
 class _AccountScreenState extends State<AccountScreen> {
-
-  final GoogleAuthSinginService googleAuth =GoogleAuthSinginService();
+  final GoogleAuthSinginService googleAuth = GoogleAuthSinginService();
 
   @override
   Widget build(BuildContext context) {
@@ -51,7 +50,8 @@ class _AccountScreenState extends State<AccountScreen> {
                   ),
                   trailing: Icon(Icons.arrow_forward_ios),
                 ),
-              ),SizedBox(height: 10),
+              ),
+              SizedBox(height: 10),
               Card(
                 child: ListTile(
                   leading: Icon(Icons.location_on_outlined),
@@ -65,7 +65,8 @@ class _AccountScreenState extends State<AccountScreen> {
                   ),
                   trailing: Icon(Icons.arrow_forward_ios),
                 ),
-              ),SizedBox(height: 10),
+              ),
+              SizedBox(height: 10),
               Card(
                 child: ListTile(
                   leading: Icon(Icons.credit_card_outlined),
@@ -79,7 +80,8 @@ class _AccountScreenState extends State<AccountScreen> {
                   ),
                   trailing: Icon(Icons.arrow_forward_ios),
                 ),
-              ),SizedBox(height: 10),
+              ),
+              SizedBox(height: 10),
               Card(
                 child: ListTile(
                   leading: Icon(Icons.local_offer_outlined),
@@ -93,7 +95,8 @@ class _AccountScreenState extends State<AccountScreen> {
                   ),
                   trailing: Icon(Icons.arrow_forward_ios),
                 ),
-              ),SizedBox(height: 10),
+              ),
+              SizedBox(height: 10),
               Card(
                 child: ListTile(
                   leading: Icon(Icons.notifications_none_outlined),
@@ -107,7 +110,8 @@ class _AccountScreenState extends State<AccountScreen> {
                   ),
                   trailing: Icon(Icons.arrow_forward_ios),
                 ),
-              ),SizedBox(height: 10),
+              ),
+              SizedBox(height: 10),
               Card(
                 child: ListTile(
                   leading: Icon(Icons.help_outline),
@@ -121,7 +125,8 @@ class _AccountScreenState extends State<AccountScreen> {
                   ),
                   trailing: Icon(Icons.arrow_forward_ios),
                 ),
-              ),SizedBox(height: 10),
+              ),
+              SizedBox(height: 10),
               Card(
                 child: ListTile(
                   leading: Icon(Icons.info_outline),

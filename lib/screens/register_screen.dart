@@ -1,10 +1,7 @@
-import 'dart:convert';
-
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:one_month_project/login_sereen/login_screen.dart';
-import 'package:one_month_project/register_screen/register_apicall_service.dart';
-import 'package:shared_preferences/shared_preferences.dart';
+import 'package:one_month_project/screens/login_screen.dart';
+import 'package:one_month_project/service/register_apicall_service.dart';
 
 class RegisterScreen extends StatefulWidget {
   const RegisterScreen({super.key});
@@ -15,13 +12,23 @@ class RegisterScreen extends StatefulWidget {
 
 class _RegisterScreenState extends State<RegisterScreen> {
   TextEditingController nameClt = TextEditingController();
-  TextEditingController usernameClt = TextEditingController();
   TextEditingController lastnameClt = TextEditingController();
   TextEditingController emailClt = TextEditingController();
   TextEditingController passwordClt = TextEditingController();
+  TextEditingController repasswordClt = TextEditingController();
+
+  @override
+  void dispose() {
+    super.dispose();
+    nameClt.dispose();
+    lastnameClt.dispose();
+    emailClt.dispose();
+    passwordClt.dispose();
+    repasswordClt.dispose();
+  }
 
   bool isObscure = true;
-  bool isobscure= true;
+  bool isobscure = true;
 
   @override
   Widget build(BuildContext context) {
@@ -104,7 +111,8 @@ class _RegisterScreenState extends State<RegisterScreen> {
               ),
               SizedBox(height: 20.0),
               TextFormField(
-                controller: usernameClt,
+                controller: repasswordClt,
+                obscureText: isobscure,
                 decoration: InputDecoration(
                   labelText: "Re-password",
                   hintText: "Enter re-password ",
@@ -176,10 +184,10 @@ class _RegisterScreenState extends State<RegisterScreen> {
                     SignUpService().registerUser(
                       context: context,
                       name: nameClt.text,
-                      username: usernameClt.text,
                       lastname: lastnameClt.text,
                       email: emailClt.text,
                       password: passwordClt.text,
+                      username: repasswordClt.text,
                     );
                   },
                   child: Text(

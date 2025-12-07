@@ -4,7 +4,8 @@
 
 import 'dart:convert';
 
-ForgetModel forgetModelFromJson(String str) => ForgetModel.fromJson(json.decode(str));
+ForgetModel forgetModelFromJson(String str) =>
+    ForgetModel.fromJson(json.decode(str));
 
 String forgetModelToJson(ForgetModel data) => json.encode(data.toJson());
 
@@ -39,15 +40,10 @@ class ForgetModel {
 class Data {
   String resetLink;
 
-  Data({
-    required this.resetLink,
-  });
+  Data({required this.resetLink});
 
-  factory Data.fromJson(Map<String, dynamic> json) => Data(
-    resetLink: json["reset_link"],
-  );
+  factory Data.fromJson(Map<String, dynamic> json) =>
+      Data(resetLink: json["reset_link"]);
 
-  Map<String, dynamic> toJson() => {
-    "reset_link": resetLink,
-  };
+  Map<String, dynamic> toJson() => {"reset_link": resetLink};
 }

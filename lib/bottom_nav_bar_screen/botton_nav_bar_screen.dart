@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:one_month_project/account_screen/account_screen.dart';
-import 'package:one_month_project/cart_screen/cart_screen.dart';
-import 'package:one_month_project/expoler_screen/explore_screen.dart';
-import 'package:one_month_project/favourite_screen/favourite_screen.dart';
-import 'package:one_month_project/product_screen/product_home_screen.dart';
+import 'package:one_month_project/screens/account_screen.dart';
+import 'package:one_month_project/screens/cart_screen.dart';
+import 'package:one_month_project/screens/explore_screen.dart';
+import 'package:one_month_project/screens/favourite_screen.dart';
+import 'package:one_month_project/screens/product_home_screen.dart';
 
 class BottonNavBarScreen extends StatefulWidget {
   const BottonNavBarScreen({super.key});

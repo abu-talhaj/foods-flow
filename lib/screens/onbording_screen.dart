@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:one_month_project/login_sereen/login_screen.dart';
-import 'package:one_month_project/register_screen/register_screen.dart';
+import 'package:one_month_project/screens/login_screen.dart';
 
 class OnbordingScreen extends StatefulWidget {
   const OnbordingScreen({super.key});

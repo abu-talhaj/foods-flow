@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:one_month_project/favourite_screen/favourite_controller.dart';
-
-import '../expoler_screen/expler_model.dart';
+import 'package:one_month_project/controller/favourite_controller.dart';
+import 'package:one_month_project/models/expler_model.dart';
 
 class FavouriteScreen extends StatefulWidget {
   const FavouriteScreen({super.key});

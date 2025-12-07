@@ -1,11 +1,8 @@
 import 'dart:convert';
-
 import 'package:get/get.dart';
 import 'package:http/http.dart' as http;
-import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:one_month_project/bottom_nav_bar_screen/botton_nav_bar_screen.dart';
-import 'package:one_month_project/product_screen/product_home_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class LoginApicallService {

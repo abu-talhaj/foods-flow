@@ -4,7 +4,8 @@
 
 import 'dart:convert';
 
-ProductsModel productsModelFromJson(String str) => ProductsModel.fromJson(json.decode(str));
+ProductsModel productsModelFromJson(String str) =>
+    ProductsModel.fromJson(json.decode(str));
 
 String productsModelToJson(ProductsModel data) => json.encode(data.toJson());
 
@@ -40,13 +41,12 @@ class Data {
   List<Product> products;
   Pagination pagination;
 
-  Data({
-    required this.products,
-    required this.pagination,
-  });
+  Data({required this.products, required this.pagination});
 
   factory Data.fromJson(Map<String, dynamic> json) => Data(
-    products: List<Product>.from(json["products"].map((x) => Product.fromJson(x))),
+    products: List<Product>.from(
+      json["products"].map((x) => Product.fromJson(x)),
+    ),
     pagination: Pagination.fromJson(json["pagination"]),
   );
 
@@ -205,23 +205,12 @@ class Category {
   String name;
   String slug;
 
-  Category({
-    required this.id,
-    required this.name,
-    required this.slug,
-  });
+  Category({required this.id, required this.name, required this.slug});
 
-  factory Category.fromJson(Map<String, dynamic> json) => Category(
-    id: json["id"],
-    name: json["name"],
-    slug: json["slug"],
-  );
+  factory Category.fromJson(Map<String, dynamic> json) =>
+      Category(id: json["id"], name: json["name"], slug: json["slug"]);
 
-  Map<String, dynamic> toJson() => {
-    "id": id,
-    "name": name,
-    "slug": slug,
-  };
+  Map<String, dynamic> toJson() => {"id": id, "name": name, "slug": slug};
 }
 
 class Image {
@@ -256,10 +245,7 @@ class Reviews {
   int averageRating;
   int reviewCount;
 
-  Reviews({
-    required this.averageRating,
-    required this.reviewCount,
-  });
+  Reviews({required this.averageRating, required this.reviewCount});
 
   factory Reviews.fromJson(Map<String, dynamic> json) => Reviews(
     averageRating: json["average_rating"],
@@ -275,22 +261,19 @@ class Reviews {
 enum ShortDescription {
   CLASSIC_ITALIAN_PIZZA,
   EMPTY,
-  MIXED_FRUIT_SMOOTHIE_WITH_YOGURT
+  MIXED_FRUIT_SMOOTHIE_WITH_YOGURT,
 }
 
 final shortDescriptionValues = EnumValues({
   "Classic Italian pizza": ShortDescription.CLASSIC_ITALIAN_PIZZA,
   "": ShortDescription.EMPTY,
-  "Mixed fruit smoothie with yogurt": ShortDescription.MIXED_FRUIT_SMOOTHIE_WITH_YOGURT
+  "Mixed fruit smoothie with yogurt":
+      ShortDescription.MIXED_FRUIT_SMOOTHIE_WITH_YOGURT,
 });
 
-enum StockStatus {
-  INSTOCK
-}
+enum StockStatus { INSTOCK }
 
-final stockStatusValues = EnumValues({
-  "instock": StockStatus.INSTOCK
-});
+final stockStatusValues = EnumValues({"instock": StockStatus.INSTOCK});
 
 class EnumValues<T> {
   Map<String, T> map;

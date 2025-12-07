@@ -15,7 +15,6 @@ class ExplerModels {
   ExplerModels({required this.image, required this.tite, required this.price});
 }
 
-
 class CartItem {
   ExplerModels product;
   int quantity;
@@ -23,10 +22,6 @@ class CartItem {
   CartItem({required this.product, this.quantity = 1});
   double get totalPrice => product.price * quantity;
 }
-
-
-
-
 
 List<ExplerModels> details = [
   ExplerModels(
@@ -156,10 +151,7 @@ List<ExplerModels> details = [
 List<ExplerModel> explore = [
   ExplerModel(image: "assets/images/png/e1.png", tite: "Pulses"),
   ExplerModel(image: "assets/images/png/e2.png", tite: "Rice"),
-  ExplerModel(
-    image: "assets/images/png/e3.png",
-    tite: "Fresh Vegetable",
-  ),
+  ExplerModel(image: "assets/images/png/e3.png", tite: "Fresh Vegetable"),
   ExplerModel(image: "assets/images/png/e4.png", tite: "Cooking Oil & Ghee"),
   ExplerModel(image: "assets/images/png/e5.png", tite: "Meat & Fish"),
   ExplerModel(image: "assets/images/png/e6.png", tite: "Bakery & Snacks"),
